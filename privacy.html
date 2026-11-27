@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chính sách quyền riêng tư — Bản Tin Sáng TMĐT</title>
+<style>
+:root{--bg:#ffe3dc;--card:#fff6f2;--ink:#1a1817;--mute:#6b5f5a;--line:#e9c9bf;--red:#990f3d}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1512;--card:#261d19;--ink:#f3e9e4;--mute:#b3a49c;--line:#3d302a;--red:#ff7aa2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding:0 max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:720px;margin:0 auto;padding-block:48px 64px}
+h1{font-size:clamp(26px,5.5vw,34px);line-height:1.2;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 28px;font-size:14px}
+h2{font-size:19px;margin:30px 0 8px}
+ul{padding-left:20px}li{margin:6px 0}
+a{color:var(--red)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card);font-weight:600}
+footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Chính sách quyền riêng tư</h1>
+  <p class="sub">Ứng dụng "Ban Tin Sang TMDT" · Cập nhật ngày 27/11/2026</p>
+
+  <p>Tài liệu này mô tả cách ứng dụng <strong>Ban Tin Sang TMDT</strong> xử lý dữ liệu.
+  Ứng dụng là một công cụ nội bộ chạy trên máy tính của chủ kênh, dùng để tải video của
+  bản tin lên kênh YouTube do chính chủ kênh sở hữu. Ứng dụng không mở cho người dùng
+  khác đăng nhập và không có người dùng nào ngoài chủ kênh.</p>
+
+  <h2>Quyền truy cập được yêu cầu</h2>
+  <table>
+    <tr><th>Phạm vi quyền</th><th>Dùng để làm gì</th></tr>
+    <tr><td>youtube.upload</td><td>Tải video của bản tin lên kênh YouTube của chủ kênh, đặt tiêu đề, mô tả, thẻ và thời điểm công khai.</td></tr>
+    <tr><td>youtube.readonly</td><td>Đọc thông tin kênh để xác nhận video đã được tải lên đúng kênh.</td></tr>
+  </table>
+
+  <h2>Dữ liệu được xử lý</h2>
+  <ul>
+    <li><strong>Mã truy cập Google (OAuth token):</strong> lưu trên ổ đĩa máy tính của chủ kênh, trong thư mục của ứng dụng. Không gửi đi đâu khác ngoài Google.</li>
+    <li><strong>Tệp video và phần mô tả:</strong> do chính chủ kênh tạo ra, được gửi tới YouTube khi đăng.</li>
+    <li><strong>Nhật ký chạy:</strong> ghi tên tệp, thời lượng và kết quả đăng, lưu trên máy của chủ kênh.</li>
+  </ul>
+
+  <h2>Những gì ứng dụng không làm</h2>
+  <ul>
+    <li>Không thu thập dữ liệu cá nhân của bất kỳ người dùng nào khác.</li>
+    <li>Không đọc, không lưu dữ liệu người xem YouTube.</li>
+    <li>Không chia sẻ, bán hay chuyển dữ liệu cho bên thứ ba.</li>
+    <li>Không dùng dữ liệu Google cho quảng cáo, huấn luyện mô hình hay bất kỳ mục đích nào khác ngoài việc đăng video nêu trên.</li>
+  </ul>
+
+  <h2>Lưu trữ và xóa dữ liệu</h2>
+  <p>Mã truy cập được giữ cho tới khi chủ kênh xóa tệp token trên máy, hoặc thu hồi quyền
+  của ứng dụng tại <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">trang quản lý quyền của tài khoản Google</a>.
+  Sau khi thu hồi, ứng dụng không còn truy cập được vào kênh.</p>
+
+  <h2>Tuân thủ chính sách của Google</h2>
+  <p>Việc sử dụng dữ liệu Google API của ứng dụng tuân theo
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+  bao gồm các yêu cầu về giới hạn sử dụng dữ liệu (Limited Use).
+  Ứng dụng cũng hoạt động theo
+  <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Điều khoản dịch vụ của YouTube</a>
+  và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a>.</p>
+
+  <h2>Liên hệ</h2>
+  <p>Mọi câu hỏi về chính sách này xin gửi tới địa chỉ hỗ trợ hiển thị trên màn hình
+  cấp quyền của ứng dụng, hoặc qua phần Giới thiệu của kênh YouTube Bản Tin Sáng TMĐT.</p>
+
+  <footer><a href="index.html">← Về trang chủ</a></footer>
+</div>
+</body>
+</html>
